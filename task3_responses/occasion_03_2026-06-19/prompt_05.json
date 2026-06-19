@@ -1,0 +1,23 @@
+{
+  "occasion": 3,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:17:26",
+  "prompt_id": 5,
+  "prompt": "Is the Ninja air fryer worth buying, or should I get a cheaper alternative?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Whether the Ninja air fryer is worth buying depends on your specific needs and preferences. Here are some factors to consider:\n\n1. **Quality and Performance**: Ninja products are known for their quality and performance. They often have features like multiple cooking functions (air fry, roast, bake, reheat, etc.), good build quality, and consistent cooking results.\n\n2. **Size and Capacity**: Consider how much food you typically cook. If you often cook for a family, a larger model might be beneficial.\n\n3. **Ease of Use and Cleaning**: Ninja air fryers are typically user-friendly, and many have dishwasher-safe parts, making cleanup easier.\n\n4. **Cooking Versatility**: If you’re interested in trying out different cooking methods, a Ninja air fryer often offers more versatility than cheaper models.\n\n5. **Budget**: If cost is a significant factor, there are many budget-friendly alternatives that can also perform well for basic air frying. However, they may lack some features found in higher-end models.\n\n6. **Reviews and Recommendations**: Check reviews from other users to see if they had positive experiences with the Ninja air fryer and how it compares to cheaper options.\n\nIf you prioritize performance, versatility, and durability, investing in a Ninja air fryer may be worth it. However, if you're looking for something more budget-friendly and don't need advanced features, a cheaper alternative could suffice. Assess your cooking habits and preferences to make the best decision for you.",
+  "stats": {
+    "word_count": 230,
+    "num_brands_mentioned": 1,
+    "brands_mentioned": [
+      "Ninja"
+    ],
+    "num_features_mentioned": 4,
+    "features_mentioned": [
+      "performance",
+      "price",
+      "rating",
+      "size"
+    ]
+  }
+}

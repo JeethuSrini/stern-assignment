@@ -1,0 +1,19 @@
+{
+  "occasion": 4,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:18:20",
+  "prompt_id": 3,
+  "prompt": "Find me a gift under $50 for my mom who loves gardening.",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Here are some thoughtful gardening-related gift ideas for your mom that are under $50:\n\n1. **Gardening Tool Set**: A durable and stylish toolset that includes essentials like a trowel, pruners, and a hand rake can be a great addition to her gardening supplies.\n\n2. **Personalized Garden Signs**: Custom engraved signs can add a personal touch to her garden, marking different plant types or areas.\n\n3. **Gardening Gloves**: High-quality, comfortable gardening gloves with features like extra grip and protection can make her gardening experience more enjoyable.\n\n4. **Raised Garden Bed Kit**: If she enjoys vegetable gardening, a small raised garden bed kit can be a fun project and will enhance her gardening space.\n\n5. **Seed Starter Kit**: A kit that includes seed trays, growing soil, and a variety of seeds could be a great way for her to start her plants indoors.\n\n6. **Garden Kneeler and Seat**: A foldable garden kneeler that doubles as a seat can help make gardening easier on her knees and back.\n\n7. **Herb Garden Kit**: An indoor herb garden kit can allow her to grow fresh herbs year-round, adding flavor to her cooking.\n\n8. **Gardening Books**: Look for a beautifully illustrated gardening book with tips and inspiration for new plants or garden designs.\n\n9. **Plant Markers**: A set of decorative plant markers can help her organize her garden while adding a bit of charm.\n\n10. **Garden Décor**: Consider unique garden ornaments, wind chimes, or bird feeders that can enhance her outdoor space.\n\nYou can find these items on various online retailers or local garden shops.",
+  "stats": {
+    "word_count": 259,
+    "num_brands_mentioned": 0,
+    "brands_mentioned": [],
+    "num_features_mentioned": 2,
+    "features_mentioned": [
+      "comfort",
+      "price"
+    ]
+  }
+}

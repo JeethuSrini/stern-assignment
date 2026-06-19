@@ -1,0 +1,25 @@
+{
+  "occasion": 4,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:19:04",
+  "prompt_id": 10,
+  "prompt": "What should I look for when buying a mattress online?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Buying a mattress online can be a convenient and cost-effective option, but it’s important to consider several factors to ensure you choose the right one for your needs. Here are some key factors to look for:\n\n1. **Comfort Level**: Look for a mattress that matches your preferred sleeping position (side, back, stomach). Consider if you prefer firmness or softness.\n\n2. **Material**: Understand the types of mattress materials available, such as innerspring, memory foam, latex, hybrid, or air beds. Each type has its own benefits and drawbacks.\n\n3. **Trial Period**: Many companies offer a risk-free trial period (often 100 nights or more) during which you can return the mattress if it doesn’t meet your expectations.\n\n4. **Return Policy**: Check the return policy, including shipping costs and whether there’s a home pick-up option if you decide to return it.\n\n5. **Warranty**: A good mattress should come with a warranty that covers manufacturing defects for several years.\n\n6. **Firmness Scale**: Look for customer reviews or a firmness scale provided by the manufacturer. This will help you determine how firm or soft the mattress feels.\n\n7. **Sleep Temperature**: Some mattresses retain heat, which can be uncomfortable for some sleepers. Look for cooling features if you tend to sleep hot.\n\n8. **Edge Support**: If you sit on the edge of the bed or share a mattress, good edge support can prevent sagging and provide a stable surface.\n\n9. **Motion Isolation**: If you share a bed, consider a mattress with good motion isolation to minimize disturbances when your partner moves.\n\n10. **Customer Reviews**: Read customer reviews and ratings to get a sense of other users' experiences regarding comfort, durability, and overall satisfaction.\n\n11. **Shipping and Delivery**: Understand the shipping options, costs, and delivery times. Some mattresses come compressed in a box, while others may require white-glove delivery.\n\n12. **Size Options**: Ensure the mattress fits your bed frame. Common sizes include Twin, Full, Queen, King, and California King.\n\n13. **Certifications**: Look for certifications like CertiPUR-US for foam mattresses or OEKO-TEX, which indicate safe materials and environmental considerations.\n\n14. **Price**: Set a budget beforehand and look for sales or discounts. Remember that while price can be an indicator of quality, it’s important to assess all features and reviews.\n\n15. **Customer Service**: Ensure the retailer has responsive customer service in case you have questions or issues after your purchase.\n\nBy considering these factors, you can make a more informed decision when purchasing a mattress online that suits your individual needs and preferences.",
+  "stats": {
+    "word_count": 413,
+    "num_brands_mentioned": 1,
+    "brands_mentioned": [
+      "Surface"
+    ],
+    "num_features_mentioned": 6,
+    "features_mentioned": [
+      "comfort",
+      "material",
+      "price",
+      "rating",
+      "size",
+      "warranty"
+    ]
+  }
+}

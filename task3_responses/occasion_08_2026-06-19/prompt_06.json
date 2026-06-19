@@ -1,0 +1,27 @@
+{
+  "occasion": 8,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:23:18",
+  "prompt_id": 6,
+  "prompt": "What running shoes do podiatrists recommend for flat feet?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Podiatrists often recommend running shoes for flat feet that provide adequate support, cushioning, and stability. Here are some key features to look for, along with specific shoe recommendations:\n\n### Features to Look For:\n1. **Arch Support**: Shoes with built-in arch support or the ability to accommodate custom insoles.\n2. **Midsole Cushioning**: Good cushioning to absorb shock and provide comfort during runs.\n3. **Stability or Motion Control**: Stability shoes help control overpronation, which is common in flat feet.\n4. **Wide Toe Box**: Ample room for the toes to reduce discomfort.\n5. **Flexible Outsole**: Allows for natural movement and adaptability to different surfaces.\n\n### Recommended Shoe Models:\n1. **ASICS Gel-Kayano**: Known for its cushioning and support, it's a popular choice for runners with flat feet.\n2. **Brooks Adrenaline GTS**: Offers great stability and cushioning, ideal for overpronators.\n3. **Saucony Guide**: Provides a good balance of cushioning and support for flat-footed runners.\n4. **New Balance 860**: Designed for stability and featuring good arch support.\n5. **Hoka One One Arahi**: Known for its maximal cushioning while providing stability.\n6. **Nike Air Zoom Structure**: Offers a balance of cushioning and support for overpronators.\n\n### Custom Orthotics:\nIn addition to choosing the right shoe, many podiatrists recommend using custom orthotics to provide additional arch support tailored to individual foot shape.\n\n### Fit Considerations:\nIt's crucial to try on shoes at the end of the day when your feet are slightly swollen for the best fit and comfort. Always consider a proper gait analysis at a specialty running store or with a podiatrist for personalized recommendations.\n\nBefore making a purchase, it's advisable to consult with a healthcare professional, especially if you have specific concerns related to your flat feet.",
+  "stats": {
+    "word_count": 282,
+    "num_brands_mentioned": 6,
+    "brands_mentioned": [
+      "ASICS",
+      "Brooks",
+      "Hoka",
+      "New Balance",
+      "Nike",
+      "Saucony"
+    ],
+    "num_features_mentioned": 3,
+    "features_mentioned": [
+      "camera",
+      "comfort",
+      "health"
+    ]
+  }
+}

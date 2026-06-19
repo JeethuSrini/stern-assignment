@@ -1,0 +1,24 @@
+{
+  "occasion": 9,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:24:27",
+  "prompt_id": 6,
+  "prompt": "What running shoes do podiatrists recommend for flat feet?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Podiatrists often recommend specific features in running shoes for individuals with flat feet, as proper support and cushioning are crucial for comfort and injury prevention. Here are some commonly recommended features and specific shoe models:\n\n### Recommended Features:\n1. **Arch Support**: Look for shoes that provide good arch support to help stabilize the foot and reduce overpronation.\n2. **Cushioning**: Adequate cushioning can absorb impact and provide comfort during runs.\n3. **Stability or Motion Control**: Shoes classified as stability or motion control are designed to limit excessive foot motion.\n4. **Firm Heel Counter**: A rigid heel counter helps maintain foot alignment and reduce motion.\n5. **Wide Toe Box**: Ensures enough space for the toes to splay naturally.\n\n### Recommended Shoe Models:\nWhile recommendations can vary based on individual foot shape and preferences, here are some shoe models commonly recommended for flat feet:\n\n1. **Asics Gel-Kayano**: Known for its cushioning and stability features.\n2. **Brooks Adrenaline GTS**: Offers great support for overpronators and has good cushioning.\n3. **New Balance 860**: Designed for stability and comfort, with options for wider fits.\n4. **Saucony Guide**: Provides good support and cushioning, making it a favorite among those with flat feet.\n5. **Hoka One One Arahi**: Combines cushioning with stability, catering well to flat-foot runners.\n\n### Custom Orthotics:\nIn some cases, podiatrists may recommend custom orthotics for individuals with flat feet, which can be used in conjunction with running shoes for added support.\n\n### Consultation:\nIt's always best to consult with a podiatrist or a specialist at a running store to find the right shoe that fits your specific needs, as each foot is unique. Additionally, trying on shoes and walking or jogging in them can help determine the best fit and support.",
+  "stats": {
+    "word_count": 287,
+    "num_brands_mentioned": 5,
+    "brands_mentioned": [
+      "ASICS",
+      "Brooks",
+      "Hoka",
+      "New Balance",
+      "Saucony"
+    ],
+    "num_features_mentioned": 1,
+    "features_mentioned": [
+      "comfort"
+    ]
+  }
+}

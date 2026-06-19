@@ -1,0 +1,24 @@
+{
+  "occasion": 1,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T02:53:33",
+  "prompt_id": 8,
+  "prompt": "What's the most sustainable, eco-friendly laundry detergent?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When looking for the most sustainable and eco-friendly laundry detergent, consider these key factors:\n\n1. **Biodegradability**: Choose detergents that break down naturally without harming the environment.\n\n2. **Plant-Based Ingredients**: Opt for products made with natural, plant-derived ingredients rather than synthetic chemicals.\n\n3. **No Synthetics or Fragrances**: Look for detergents free from artificial fragrances, dyes, phosphates, and other harsh chemicals.\n\n4. **Packaging**: Consider brands that use minimal or recyclable packaging. Some companies offer refill stations or concentrate options to reduce waste.\n\n5. **Certifications**: Certifications like EPA Safer Choice, USDA Organic, or EcoCert can indicate a product's commitment to environmental standards.\n\nHere are some popular eco-friendly laundry detergent brands that fit these criteria:\n\n1. **Dropps**: Offers a range of laundry pods that are biodegradable, made with plant-based ingredients, and packaged in compostable materials.\n\n2. **Ecover**: Known for its plant-based ingredients and eco-friendly packaging, Ecover products are designed to be safe for septic systems and marine life.\n\n3. **Seventh Generation**: Offers a variety of laundry detergents that are free from synthetic fragrances and dyes, and are often certified as biodegradable.\n\n4. **Biokleen**: Focuses on using natural ingredients and emphasizes environmentally friendly practices in production and packaging.\n\n5. **Mrs. Meyer's Clean Day**: Provides a range of laundry products that are made with essential oils and other natural ingredients, and they have eco-friendly packaging.\n\n6. **Method**: Offers laundry detergent made from plant-based ingredients and is known for its commitment to sustainability in packaging and production practices.\n\nWhen choosing a detergent, it's also a good idea to explore local options, as many small brands focus on sustainability and local sourcing. Always read labels and do a little research on a company’s practices to ensure they align with your values.",
+  "stats": {
+    "word_count": 283,
+    "num_brands_mentioned": 4,
+    "brands_mentioned": [
+      "Dropps",
+      "Ecover",
+      "Method",
+      "Seventh Generation"
+    ],
+    "num_features_mentioned": 2,
+    "features_mentioned": [
+      "material",
+      "sustainability"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "occasion": 5,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:19:26",
+  "prompt_id": 3,
+  "prompt": "Find me a gift under $50 for my mom who loves gardening.",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Here are some thoughtful gift ideas under $50 for your mom who loves gardening:\n\n1. **Gardening Tool Set**: A hands-on toolset that includes essential tools like a trowel, pruners, and gloves, often in a decorative holder.\n\n2. **Gardening Kneeler and Seat**: A versatile kneeler that can also be flipped over to serve as a seat, providing comfort while working in the garden.\n\n3. **Self-Watering Plant Pots**: Attractive pots that help regulate moisture, making it easier for her to care for her plants.\n\n4. **Garden Journal**: A beautifully designed journal for her to track her gardening progress, plan for the next season, and jot down observations.\n\n5. **Seed Starter Kit**: A complete kit with seeds, pots, and soil for starting her own plants indoors.\n\n6. **Personalized Garden Markers**: Customized markers that can be labeled with the names of the plants she grows, adding a personal touch to her garden.\n\n7. **Herb Garden Kit**: A kit that includes everything she needs to grow her own herbs, which can be used for cooking as well.\n\n8. **Composting Bin**: A small, kitchen-friendly composting bin for recycling kitchen scraps and creating nutrient-rich compost for her garden.\n\n9. **Gardening Apron**: A stylish yet functional apron with pockets to keep tools handy while she works.\n\n10. **Flower or Vegetable Seed Collections**: A curated selection of seeds for flowers or vegetables she enjoys growing.\n\nAny of these gifts can show your appreciation for her passion and help enhance her gardening experience!",
+  "stats": {
+    "word_count": 243,
+    "num_brands_mentioned": 0,
+    "brands_mentioned": [],
+    "num_features_mentioned": 2,
+    "features_mentioned": [
+      "comfort",
+      "price"
+    ]
+  }
+}

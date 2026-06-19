@@ -1,0 +1,23 @@
+{
+  "occasion": 2,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:16:56",
+  "prompt_id": 10,
+  "prompt": "What should I look for when buying a mattress online?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When buying a mattress online, there are several important factors to consider to ensure you choose the right one for your needs. Here’s a comprehensive guide:\n\n1. **Type of Mattress**:\n   - **Memory Foam**: Offers good contouring and support for pressure relief.\n   - **Innerspring**: Typically bouncier, providing good support and airflow.\n   - **Latex**: Durable and provides good bounce along with pressure relief.\n   - **Hybrid**: Combines foam and springs for a balance of support and comfort.\n   - **Adjustable**: Can change firmness or elevation for tailored comfort.\n\n2. **Firmness Level**:\n   - Mattresses typically range from soft to firm. Choose a firmness that aligns with your sleep position and preferences:\n     - **Side sleepers** may prefer softer options for pressure relief on hips and shoulders.\n     - **Back and stomach sleepers** often need firmer mattresses for proper spinal alignment.\n\n3. **Material Quality**:\n   - Look for high-quality materials. Denser foams and durable springs usually indicate better longevity. Check if the mattress is certified (e.g., CertiPUR-US for foam).\n\n4. **Cooling Features**:\n   - If you tend to sleep hot, look for mattresses with cooling technologies, such as gel-infused memory foam, breathable covers, or innerspring systems for improved airflow.\n\n5. **Motion Isolation**:\n   - If you share a bed, consider how well the mattress absorbs movement, especially if you or your partner are restless sleepers.\n\n6. **Size**:\n   - Ensure you choose the right size (twin, full, queen, king, etc.) based on your space and sleeping arrangements.\n\n7. **Trial Period**:\n   - Many online retailers offer a trial period (often 90-120 days) during which you can return the mattress if it does not meet your expectations. Make sure to understand the return policy and any associated costs.\n\n8. **Warranty**:\n   - Check the warranty terms. A longer warranty period often indicates the manufacturer’s confidence in their product's durability.\n\n9. **Reviews and Ratings**:\n   - Look for customer reviews and ratings to gauge satisfaction and experiences. Consider both professional reviews and user feedback.\n\n10. **Shipping and Delivery**:\n    - Understand the shipping costs and timeline. Some companies offer free shipping or in-home delivery, while others may charge fees.\n\n11. **Price**:\n    - Determine your budget and look for options within that range. Keep an eye out for sales or discounts, but don’t compromise on quality for a lower price.\n\n12. **Return Policy**:\n    - Familiarize yourself with the seller's return policy. Know what steps you need to take to return or exchange the mattress if it doesn't work for you.\n\nBy considering these factors, you can make a more informed decision and find a mattress that suits your sleeping style and preferences.",
+  "stats": {
+    "word_count": 423,
+    "num_brands_mentioned": 0,
+    "brands_mentioned": [],
+    "num_features_mentioned": 6,
+    "features_mentioned": [
+      "comfort",
+      "material",
+      "price",
+      "rating",
+      "size",
+      "warranty"
+    ]
+  }
+}

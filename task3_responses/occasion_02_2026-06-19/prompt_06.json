@@ -1,0 +1,24 @@
+{
+  "occasion": 2,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:16:34",
+  "prompt_id": 6,
+  "prompt": "What running shoes do podiatrists recommend for flat feet?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Podiatrists often recommend specific types of running shoes for individuals with flat feet to provide the necessary support and stability. Some features to look for include:\n\n1. **Arch Support**: Shoes with enhanced arch support help to compensate for the lack of a natural arch in flat feet.\n\n2. **Motion Control**: Running shoes designed for stability or motion control are beneficial as they help guide the foot into a more neutral position.\n\n3. **Cushioning**: Adequate cushioning can absorb shock and provide comfort during runs, which is important for flat feet.\n\n4. **Wide Toe Box**: Shoes with a wider toe box can accommodate foot shape and reduce pressure on the toes.\n\nSome specific brands and models commonly recommended by podiatrists for flat feet include:\n\n1. **ASICS Gel-Kayano**: Offers stability and cushioning.\n2. **Brooks Adrenaline GTS**: Known for its support and comfort.\n3. **Saucony Guide**: Provides good support for overpronators, which is common in flat-footed runners.\n4. **New Balance 860**: Offers stability and is known for its supportive fit.\n5. **Hoka One One Arahi**: Combines cushioning with stability features.\n\nIt’s advisable to get properly fitted at a specialty running store and consult with a podiatrist for personalized recommendations based on individual needs and foot structure. Additionally, custom orthotics may be recommended in combination with certain shoe types for optimal support.",
+  "stats": {
+    "word_count": 217,
+    "num_brands_mentioned": 5,
+    "brands_mentioned": [
+      "ASICS",
+      "Brooks",
+      "Hoka",
+      "New Balance",
+      "Saucony"
+    ],
+    "num_features_mentioned": 1,
+    "features_mentioned": [
+      "comfort"
+    ]
+  }
+}

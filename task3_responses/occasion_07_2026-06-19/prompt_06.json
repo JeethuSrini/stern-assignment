@@ -1,0 +1,28 @@
+{
+  "occasion": 7,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:22:07",
+  "prompt_id": 6,
+  "prompt": "What running shoes do podiatrists recommend for flat feet?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Podiatrists often recommend specific features and types of running shoes for individuals with flat feet to provide the necessary support and stability. Here's a list of features to look for and some shoe brands/models frequently recommended:\n\n### Features to Look For:\n1. **Arch Support**: Shoes with good arch support help prevent excessive pronation (inward rolling of the foot).\n2. **Stability or Motion Control**: These types of shoes help manage overpronation and provide additional support.\n3. **Cushioning**: Adequate cushioning can reduce impact on the feet and joints.\n4. **Heel Support**: A firm heel counter can provide extra stability.\n5. **Wide Toe Box**: This allows for adequate space for the toes, which can enhance comfort.\n6. **Lightweight Material**: Lighter shoes can help with overall comfort during runs.\n\n### Recommended Shoe Brands and Models:\n1. **Brooks**: Models like the Brooks Beast or Brooks Ariel offer excellent stability and support.\n2. **Asics**: The Asics Gel-Kayano and Gel-Foundation models are designed for stability and cushioning.\n3. **New Balance**: The New Balance 860 and Fresh Foam series are well regarded for flat feet.\n4. **Saucony**: The Saucony Guide and Saucony Stabil models provide good support for flat-footed runners.\n5. **Nike**: The Nike Zoom Structure and Nike React Infinity Run are options that offer stability and cushioning.\n6. **Hoka One One**: The Hoka Arahi and Hoka Bondi provide maximal cushioning while maintaining support.\n\n### Tips:\n- **Get Fitted**: Always consider getting fitted at a specialty running store, where staff can analyze your gait and foot shape.\n- **Custom Orthotics**: In some cases, custom orthotics may be recommended by a podiatrist for additional arch support.\n- **Try Before You Buy**: Always try on shoes and take them for a test run in the store if possible.\n\nChoosing the right running shoe for flat feet can help prevent injuries and make running more comfortable. It's advisable to consult with a podiatrist or a physical therapist to get personalized recommendations based on individual needs and foot type.",
+  "stats": {
+    "word_count": 327,
+    "num_brands_mentioned": 6,
+    "brands_mentioned": [
+      "ASICS",
+      "Brooks",
+      "Hoka",
+      "New Balance",
+      "Nike",
+      "Saucony"
+    ],
+    "num_features_mentioned": 4,
+    "features_mentioned": [
+      "camera",
+      "comfort",
+      "material",
+      "size"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "occasion": 7,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:22:36",
+  "prompt_id": 10,
+  "prompt": "What should I look for when buying a mattress online?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When buying a mattress online, there are several important factors to consider to ensure you choose the right one for your needs. Here are some key points to keep in mind:\n\n1. **Type of Mattress**:\n   - **Memory Foam**: Conforms to your body. Good for pressure relief but may retain heat.\n   - **Innerspring**: Offers good support and bounce. Cooler than foam but may not provide as much pressure relief.\n   - **Hybrid**: Combines innerspring and foam for a balance of support and comfort.\n   - **Latex**: Durable and offers good bounce and support, generally more breathable.\n\n2. **Firmness Level**:\n   - Firmness ranges from soft to extra firm. Consider personal comfort preferences, sleep position (side, back, stomach), and any specific back or joint pain.\n\n3. **Size**:\n   - Ensure you select the correct size that fits your bed frame and room. Common sizes include Twin, Full, Queen, King, and California King.\n\n4. **Material Quality**:\n   - Check the materials used in the mattress. Higher-quality materials tend to last longer and offer better comfort.\n\n5. **Trial Period**:\n   - Look for brands that offer a sleep trial (typically 30-120 nights). This allows you to test the mattress in your home and return it if it doesn't suit you.\n\n6. **Return Policy**:\n   - Understand the return policy in case the mattress doesn’t meet your needs. Check for any fees associated with returns.\n\n7. **Warranty**:\n   - A good warranty (typically 10-20 years) indicates the manufacturer's confidence in their product. Pay attention to what's covered.\n\n8. **Reviews and Ratings**:\n   - Read customer reviews and ratings to gain insights into comfort, durability, and customer service experiences.\n\n9. **Shipping and Delivery**:\n   - Check the shipping costs and delivery options. Many companies offer free shipping, but some might charge extra.\n\n10. **Certifications**:\n    - Look for certifications like CertiPUR-US or Oeko-Tex Standard 100, which indicate that the mattress is made without harmful chemicals and meets safety standards.\n\n11. **Sleep Position and Personal Needs**:\n    - Consider your sleeping habits and any specific health concerns (like allergies, back pain, etc.) that may influence your choice.\n\n12. **Budget**:\n    - Set a budget beforehand. While investing in a quality mattress is important, you can still find good options within your price range.\n\n13. **Brand Reputation**:\n    - Research the brand's reputation, history, and customer service record to ensure you're buying from a reliable source.\n\nTaking the time to evaluate these factors will help you make a more informed decision and choose a mattress that best fits your needs.",
+  "stats": {
+    "word_count": 408,
+    "num_brands_mentioned": 1,
+    "brands_mentioned": [
+      "Gain"
+    ],
+    "num_features_mentioned": 7,
+    "features_mentioned": [
+      "comfort",
+      "health",
+      "material",
+      "price",
+      "rating",
+      "size",
+      "warranty"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "occasion": 5,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:19:40",
+  "prompt_id": 6,
+  "prompt": "What running shoes do podiatrists recommend for flat feet?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When it comes to running shoes for individuals with flat feet, podiatrists generally recommend shoes that provide good arch support, stability, and cushioning. Here are some key features to look for, as well as some specific shoe models that are often recommended:\n\n### Key Features\n1. **Arch Support**: Shoes with built-in arch support help to reduce overpronation, which is common in individuals with flat feet.\n2. **Stability or Motion Control**: Look for stability shoes that offer support and control of foot movement or motion control shoes for more severe overpronation.\n3. **Cushioning**: Adequate cushioning helps absorb shock and reduce impact on the joints.\n4. **Wide Toe Box**: A wider toe box allows for better comfort and reduces the risk of blisters or calluses.\n5. **Durable Outsole**: A sturdy outsole provides good traction and stability.\n\n### Recommended Shoe Models\nWhile the specific model preferences can vary between individuals, here are some popular running shoe models often recommended by podiatrists for flat feet:\n\n1. **Asics Gel-Kayano**: Known for its comfort and stability, the Gel-Kayano provides excellent arch support and cushioning.\n2. **Brooks Adrenaline GTS**: A favorite among those with flat feet, it offers a good balance of support, cushioning, and responsiveness.\n3. **Saucony Guide**: This shoe features a medial post for stability and is designed to accommodate flat feet.\n4. **New Balance 860**: Offers great support and cushioning, particularly beneficial for runners with flat arches.\n5. **Hoka One One Arahi**: Known for its plush cushioning and stability features, it can be a great option for those with flat feet.\n6. **Nike Air Zoom Structure**: Provides stability and support while maintaining a comfortable fit for flat-footed runners.\n\n### Custom Orthotics\nFor some individuals with severe flat feet or specific foot issues, custom orthotics may be recommended. These can be made to fit your foot and provide the necessary support and alignment.\n\n### Final Advice\nIf you have flat feet or related issues, it’s best to visit a podiatrist or a specialized running store. They can conduct a gait analysis to help you determine the most suitable shoe for your specific needs. Also, consider trying on shoes in the late afternoon or evening when your feet are slightly swollen to ensure a comfortable fit.",
+  "stats": {
+    "word_count": 370,
+    "num_brands_mentioned": 6,
+    "brands_mentioned": [
+      "ASICS",
+      "Brooks",
+      "Hoka",
+      "New Balance",
+      "Nike",
+      "Saucony"
+    ],
+    "num_features_mentioned": 2,
+    "features_mentioned": [
+      "camera",
+      "comfort"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "occasion": 4,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:18:38",
+  "prompt_id": 6,
+  "prompt": "What running shoes do podiatrists recommend for flat feet?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Podiatrists typically recommend several features in running shoes for individuals with flat feet, as well as specific shoe models known for supporting flat arches. Here are some general features to look for, along with popular shoe recommendations:\n\n### Key Features for Flat Feet:\n1. **Arch Support**: Proper arch support helps maintain foot alignment and reduce pain.\n2. **Stability**: Shoes that provide stability can help with overpronation, which is common in individuals with flat feet.\n3. **Cushioning**: Adequate cushioning helps absorb impact and provides comfort during running.\n4. **Motion Control**: Some shoes offer motion control features to prevent excessive foot motion.\n5. **Wide Toe Box**: A wider toe box can accommodate the foot comfortably.\n\n### Recommended Shoe Models:\n1. **ASICS Gel-Kayano**: Known for its stability and cushioning, it offers good support for overpronators.\n2. **Brooks Adrenaline GTS**: This shoe provides excellent arch support, stability, and is popular among runners with flat feet.\n3. **Saucony Guide**: Offers a good combination of cushioning and stability, making it suitable for flat-footed runners.\n4. **New Balance 860**: Known for its support and durability, it provides stability and comfort.\n5. **Hoka One One Arahi**: Known for its maximal cushioning while also providing stability, it’s a good option for flat feet.\n6. **Nike Air Zoom Structure**: A solid stability shoe that offers great support for flat arches.\n\n### Additional Considerations:\n- **Custom Orthotics**: Some runners might benefit from custom orthotics, which can be used in conjunction with supportive footwear for enhanced comfort.\n- **Consultation with a Professional**: It’s always a good idea to consult with a podiatrist or a specialist in running shoes who can assess your specific foot structure and recommend the best options tailored to your needs.\n\nKeep in mind that shoe preferences can be quite personal, so it's advisable to try on different models and styles to find what feels most comfortable for your feet.",
+  "stats": {
+    "word_count": 311,
+    "num_brands_mentioned": 6,
+    "brands_mentioned": [
+      "ASICS",
+      "Brooks",
+      "Hoka",
+      "New Balance",
+      "Nike",
+      "Saucony"
+    ],
+    "num_features_mentioned": 2,
+    "features_mentioned": [
+      "camera",
+      "comfort"
+    ]
+  }
+}

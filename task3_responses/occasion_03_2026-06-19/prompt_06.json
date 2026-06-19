@@ -1,0 +1,26 @@
+{
+  "occasion": 3,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:17:30",
+  "prompt_id": 6,
+  "prompt": "What running shoes do podiatrists recommend for flat feet?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Podiatrists often recommend specific features in running shoes for individuals with flat feet to provide adequate support, stability, and comfort. Here are some general characteristics and shoe models that are commonly recommended:\n\n### Key Features to Look For:\n1. **Arch Support**: Shoes with built-in arch support help to stabilize flat feet.\n2. **Stability Control**: Stability shoes or motion control shoes provide extra support and can help prevent overpronation (inward rolling of the foot).\n3. **Cushioning**: Adequate cushioning can help absorb shock and enhance comfort, especially for longer runs.\n4. **Wide Toe Box**: A wider toe box allows the toes to spread naturally, which can enhance comfort.\n5. **Durability**: Look for shoes made with durable materials to withstand the rigors of running.\n\n### Recommended Shoe Models:\nWhile individual needs can vary, some shoe models frequently recommended for flat feet include:\n\n1. **ASICS Gel-Kayano**: Known for its stability and cushioning, it provides good support for flat-footed runners.\n2. **Brooks Adrenaline GTS**: Offers a good balance of cushioning and stability, catering to various pronation issues.\n3. **New Balance 860**: Designed for overpronators, it provides reliable support and cushioning.\n4. **Saucony Guide**: A stability shoe with a focus on comfort and support.\n5. **Hoka One One Arahi**: Offers a blend of cushioning and support with a wide base, ideal for flat feet.\n6. **Nike Structure**: Provides stability and comfort for runners needing extra support.\n\n### Custom Orthotics:\nIn some cases, podiatrists might recommend custom orthotics to be used with running shoes for enhanced support and alignment.\n\n### Final Tips:\n- It’s always best to try on shoes and see how they feel during a run. \n- Consider visiting a specialty running store where staff can perform a gait analysis.\n- If you have specific foot issues or conditions, consulting directly with a podiatrist is the best way to get personalized recommendations.\n\nRemember to replace running shoes regularly, as worn-out shoes can exacerbate problems associated with flat feet.",
+  "stats": {
+    "word_count": 323,
+    "num_brands_mentioned": 6,
+    "brands_mentioned": [
+      "ASICS",
+      "Brooks",
+      "Hoka",
+      "New Balance",
+      "Nike",
+      "Saucony"
+    ],
+    "num_features_mentioned": 2,
+    "features_mentioned": [
+      "comfort",
+      "material"
+    ]
+  }
+}

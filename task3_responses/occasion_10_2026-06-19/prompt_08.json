@@ -1,0 +1,24 @@
+{
+  "occasion": 10,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:25:41",
+  "prompt_id": 8,
+  "prompt": "What's the most sustainable, eco-friendly laundry detergent?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Choosing a sustainable, eco-friendly laundry detergent involves considering several factors, including the ingredients used, packaging, production methods, and the company's overall environmental impact. Here are some popular options known for their eco-friendly attributes:\n\n1. **Ecover** - Ecover offers several laundry products made from plant-based ingredients and is known for its commitment to sustainability, including biodegradable formulations and eco-friendly packaging.\n\n2. **Seventh Generation** - This brand emphasizes plant-based ingredients and is transparent about its sourcing. They have a range of laundry detergents that are USDA Certified Biobased and free from phosphates and synthetic fragrances.\n\n3. **Mrs. Meyer's Clean Day** - Mrs. Meyer's products are made with essential oils and plant-derived ingredients. They focus on reducing their environmental impact through biodegradable formulas and responsible packaging.\n\n4. **Puracy** - Known for its natural and eco-friendly formulations, Puracy offers plant-based laundry detergents that are free of harsh chemicals, sulfates, and toxins.\n\n5. **Dr. Bronner's** - This brand is famous for its soap products and has a laundry detergent made from organic and fair-trade ingredients, focusing heavily on sustainability and ethical practices.\n\n6. **Biokleen** - Biokleen offers a variety of eco-friendly laundry detergents that are highly concentrated and made with plant-based ingredients, and they aim to minimize packaging waste.\n\n7. **Nellie’s All-Natural** - This brand provides laundry soda made from simple, natural ingredients, and its packaging is minimal and eco-friendly.\n\nWhen selecting a sustainable laundry detergent, consider checking for certifications such as USDA Organic, EPA Safer Choice, or CarbonNeutral. Additionally, look for refill options or brands that use recycled materials for packaging to further reduce environmental impact.",
+  "stats": {
+    "word_count": 262,
+    "num_brands_mentioned": 4,
+    "brands_mentioned": [
+      "Dr. Bronner",
+      "Ecover",
+      "Puracy",
+      "Seventh Generation"
+    ],
+    "num_features_mentioned": 2,
+    "features_mentioned": [
+      "material",
+      "sustainability"
+    ]
+  }
+}

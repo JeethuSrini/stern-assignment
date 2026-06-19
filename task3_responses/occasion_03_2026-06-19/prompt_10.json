@@ -1,0 +1,23 @@
+{
+  "occasion": 3,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:17:55",
+  "prompt_id": 10,
+  "prompt": "What should I look for when buying a mattress online?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When buying a mattress online, there are several key factors to consider to ensure you choose the right one for your needs:\n\n1. **Mattress Type:** Understand the different types of mattresses available, such as memory foam, innerspring, latex, hybrid, and adjustable air mattresses. Each type has unique properties affecting comfort, support, and durability.\n\n2. **Firmness Level:** Mattresses come in various firmness levels (soft, medium, firm). Consider your sleeping position (side, back, stomach) and personal comfort preferences when selecting firmness.\n\n3. **Material Quality:** Look for high-quality materials that contribute to durability and support. Check for certifications (like CertiPUR-US for foam) to ensure they are free from harmful chemicals.\n\n4. **Size:** Make sure to choose the right size for your bed and sleeping space, whether it’s twin, full, queen, king, or California king.\n\n5. **Pressure Relief & Support:** A good mattress should offer proper support for your spine and joints, as well as pressure relief, especially if you have any specific pain points.\n\n6. **Trial Period:** Check if the mattress comes with a risk-free trial period. Many online retailers offer a trial of 90 nights or more, allowing you to test the mattress before committing.\n\n7. **Return Policy:** Understand the return policy in case the mattress doesn’t meet your expectations. Look for options that are hassle-free and offer full refunds.\n\n8. **Shipping and Delivery:** Consider shipping costs and delivery details, including any possible setup or removal of your old mattress.\n\n9. **Warranty:** Look for a mattress with a good warranty (usually 10 years or more). This can protect your investment against defects and premature wear.\n\n10. **Customer Reviews:** Read customer reviews and ratings to gauge the experiences of other buyers regarding comfort, durability, and customer service.\n\n11. **Price and Budget:** Determine your budget beforehand and look for options within that range. Keep an eye out for sales and discounts.\n\n12. **Brand Reputation:** Research the brand’s reputation and history. Established brands often have better customer service and product quality.\n\nBy considering these factors and doing your research, you can make a more informed decision and find a mattress that suits your needs.",
+  "stats": {
+    "word_count": 349,
+    "num_brands_mentioned": 0,
+    "brands_mentioned": [],
+    "num_features_mentioned": 6,
+    "features_mentioned": [
+      "comfort",
+      "material",
+      "price",
+      "rating",
+      "size",
+      "warranty"
+    ]
+  }
+}

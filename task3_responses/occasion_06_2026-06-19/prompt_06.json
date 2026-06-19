@@ -1,0 +1,28 @@
+{
+  "occasion": 6,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:20:53",
+  "prompt_id": 6,
+  "prompt": "What running shoes do podiatrists recommend for flat feet?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Podiatrists often recommend several key features in running shoes for individuals with flat feet to provide the necessary support and stability. Here are some brands and models that are frequently recommended:\n\n1. **Asics Gel-Kayano**: Known for its excellent support and cushioning, the Gel-Kayano series offers stability features that help manage overpronation.\n\n2. **Brooks Adrenaline GTS**: This shoe is designed for overpronators and provides a good balance of support and cushioning, making it a popular choice for flat-footed runners.\n\n3. **Saucony Guide**: The Guide series is recognized for its lightweight stability and responsive cushioning, helping to support flat arches effectively.\n\n4. **New Balance 860**: Known for its stability and cushioned fit, the 860 series offers support that can accommodate flat feet while providing a comfortable running experience.\n\n5. **Hoka One One Arahi**: This shoe combines maximal cushioning with stability features, making it suitable for flat-footed runners looking for a soft and supportive feel.\n\n6. **Nike React Infinity Run**: Designed with stability and comfort in mind, this model offers a wide base which can help with pronation control.\n\n7. **Altra Torin**: While Altra shoes typically feature a wide toe box and a zero drop design, some models provide enough stability for flat-footed runners, depending on individual needs.\n\nWhen selecting a running shoe, it's crucial to consider personal comfort, fit, and any specific recommendations from a healthcare professional, as individuals' needs can vary significantly. Custom orthotics may also be beneficial for some flat-footed runners. It's advisable to try on shoes and consult with a specialist at a running store or a podiatrist for personalized recommendations.",
+  "stats": {
+    "word_count": 262,
+    "num_brands_mentioned": 7,
+    "brands_mentioned": [
+      "ASICS",
+      "Altra",
+      "Brooks",
+      "Hoka",
+      "New Balance",
+      "Nike",
+      "Saucony"
+    ],
+    "num_features_mentioned": 3,
+    "features_mentioned": [
+      "comfort",
+      "health",
+      "size"
+    ]
+  }
+}

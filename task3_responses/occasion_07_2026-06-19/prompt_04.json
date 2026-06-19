@@ -1,0 +1,29 @@
+{
+  "occasion": 7,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:21:54",
+  "prompt_id": 4,
+  "prompt": "What's the best robot vacuum for pet hair?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "As of my last update in October 2023, several robot vacuums are highly recommended for handling pet hair due to their powerful suction, efficient filtration systems, and specialized features. Here are some of the best options:\n\n1. **iRobot Roomba 980/981**: These models offer strong suction and a high-efficiency filter to capture allergens and pet hair. They also have advanced navigation and can be controlled via a smartphone app.\n\n2. **Roborock S7**: Known for its strong suction power and mopping capabilities, the Roborock S7 is effective on both pet hair and hard surfaces. Its intelligent mapping allows it to efficiently cover large areas.\n\n3. **Ecovacs Deebot T8 AIVI**: This vacuum features advanced obstacle detection and has a strong suction power. It also offers mopping capabilities, making it versatile for homes with pets.\n\n4. **Neato D8**: With its D-shape design, the Neato D8 can reach corners better than round models. It has strong suction, a large dustbin, and a HEPA filter, making it efficient for collecting pet hair.\n\n5. **Shark IQ Robot**: This option features self-emptying capabilities and powerful suction, making it a great choice for pet owners. It's also equipped with a HEPA filter to keep allergens in check.\n\nWhen choosing a robot vacuum for pet hair, consider factors such as the size of your home, floor type, and any specific features you might need (like mopping or advanced navigation). Always check for the latest reviews and updates, as new models frequently come to market.",
+  "stats": {
+    "word_count": 244,
+    "num_brands_mentioned": 7,
+    "brands_mentioned": [
+      "Deebot",
+      "Ecovacs",
+      "Neato",
+      "Roborock",
+      "Roomba",
+      "Shark",
+      "iRobot"
+    ],
+    "num_features_mentioned": 4,
+    "features_mentioned": [
+      "performance",
+      "rating",
+      "size",
+      "sustainability"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "occasion": 4,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:18:26",
+  "prompt_id": 4,
+  "prompt": "What's the best robot vacuum for pet hair?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "As of October 2023, several robot vacuums are highly regarded for their effectiveness in picking up pet hair. Here are some of the top options:\n\n1. **iRobot Roomba 980/981**: Known for its powerful suction and advanced navigation, the Roomba 980 is great for picking up pet hair from various surfaces. It also has a \"pet hair\" filter that captures allergens and is compatible with the iRobot Home app for scheduling.\n\n2. **Roborock S7**: The Roborock S7 offers excellent suction and features a self-cleaning mop function. It is especially effective on pet hair and includes a powerful motor and a large dustbin to handle more debris.\n\n3. **Neato D8**: With its D-shape design, the Neato D8 can get into corners effectively. It has strong suction and is equipped with a high-performance filter designed specifically for capturing pet hair and dander.\n\n4. **Ecovacs Deebot Ozmo T8 AIVI**: This robot vacuum not only vacuums but also mops, making it versatile for pet owners. It has good suction power and smart mapping capabilities, which helps it navigate around your home efficiently.\n\n5. **Shark IQ Robot Self-Empty XL**: This model features a self-emptying base, ensuring you won't have to manually empty the dustbin frequently. It has strong suction and a self-cleaning brush to prevent hair wrap.\n\n6. **Bissell SpinWave Robot**: This vacuum features both vacuuming and mopping capabilities and is specifically designed for pet owners. It effectively handles pet hair and has a unique feature that allows it to scrub floors.\n\nWhen choosing a robot vacuum for pet hair, consider factors such as suction power, brush design, navigation features, and whether you prefer additional functionalities like mopping. Additionally, reading customer reviews and looking for the latest models can help ensure you select the best vacuum for your needs.",
+  "stats": {
+    "word_count": 293,
+    "num_brands_mentioned": 7,
+    "brands_mentioned": [
+      "Deebot",
+      "Ecovacs",
+      "Neato",
+      "Roborock",
+      "Roomba",
+      "Shark",
+      "iRobot"
+    ],
+    "num_features_mentioned": 3,
+    "features_mentioned": [
+      "performance",
+      "rating",
+      "sustainability"
+    ]
+  }
+}

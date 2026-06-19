@@ -1,0 +1,22 @@
+{
+  "occasion": 5,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:20:13",
+  "prompt_id": 10,
+  "prompt": "What should I look for when buying a mattress online?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When buying a mattress online, there are several key factors to consider to ensure you choose the right one for your needs:\n\n1. **Type of Mattress**:\n   - **Memory Foam**: Offers contouring support and pressure relief.\n   - **Innerspring**: Provides support with a bouncier feel; generally cooler than foam.\n   - **Latex**: Durable and responsive; good for those who want a natural option.\n   - **Hybrid**: Combines elements of foam and innerspring for balanced support and comfort.\n\n2. **Firmness Level**:\n   - Familiarize yourself with different firmness levels (soft, medium, firm) and think about what works best for your sleeping position (e.g., side, back, stomach).\n\n3. **Sleep Position**:\n   - Consider how your sleeping position affects your needs. Side sleepers typically need more cushioning for shoulders and hips, while back and stomach sleepers usually require firmer support.\n\n4. **Materials**:\n   - Look into the quality of the materials used. Higher-quality foams and durable fabrics often mean a more comfortable and longer-lasting mattress.\n\n5. **Trial Period**:\n   - Many online retailers offer risk-free trial periods (often 100 nights or more). This allows you to try the mattress at home and return it if it doesn’t meet your expectations.\n\n6. **Warranty**:\n   - Check the mattress warranty terms to understand what is covered and for how long. A good warranty can give you peace of mind regarding defects and durability.\n\n7. **Return Policy**:\n   - Be mindful of the return policy in case the mattress does not meet your needs. Look for clear terms regarding returns and any potential fees.\n\n8. **Shipping Costs**:\n   - Investigate whether shipping is free, and if not, consider additional costs. Many companies offer free delivery, but it's good to confirm.\n\n9. **Combating Heat**:\n   - If you tend to sleep hot, look for materials designed for breathability or cooling features, such as gel-infused foam or breathable covers.\n\n10. **Customer Reviews**:\n   - Read customer reviews to gauge satisfaction, comfort levels, durability, and the overall experience with the mattress. Look for patterns in comments about durability, support, and any specific issues.\n\n11. **Certifications**:\n   - Look for certifications like CertiPUR-US or OEKO-TEX, which can indicate that the materials are safe, made without harmful chemicals, and meet certain environmental guidelines.\n\n12. **Budget**:\n   - Determine your budget ahead of time. Consider the investment you’re making in your sleep quality, but also be clear on what you can afford.\n\nBy keeping these factors in mind, you'll be better equipped to choose a mattress that meets your individual needs and preferences.",
+  "stats": {
+    "word_count": 406,
+    "num_brands_mentioned": 0,
+    "brands_mentioned": [],
+    "num_features_mentioned": 5,
+    "features_mentioned": [
+      "comfort",
+      "material",
+      "price",
+      "rating",
+      "warranty"
+    ]
+  }
+}

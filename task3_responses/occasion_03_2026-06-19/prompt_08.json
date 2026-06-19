@@ -1,0 +1,24 @@
+{
+  "occasion": 3,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:17:43",
+  "prompt_id": 8,
+  "prompt": "What's the most sustainable, eco-friendly laundry detergent?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Choosing the most sustainable and eco-friendly laundry detergent often depends on several factors, including ingredients, packaging, production practices, and certifications. Here are some key features to consider and a few brands that are often recognized for their eco-friendly practices:\n\n### Key Features to Look For:\n1. **Plant-Based Ingredients**: Look for detergents made from natural, plant-derived ingredients without synthetic chemicals.\n2. **Biodegradable**: Ensure that the detergent is biodegradable and won't harm aquatic life.\n3. **Phosphate-Free**: Avoid phosphates, which can contribute to water pollution.\n4. **Eco-Friendly Packaging**: Brands that use recycled materials or are refillable can reduce plastic waste.\n5. **Cruelty-Free**: Look for brands that don’t test on animals.\n6. **Certifications**: Certifications like USDA Organic, EcoLogo, or EPA Safer Choice can indicate better environmental practices.\n\n### Popular Eco-Friendly Detergent Brands:\n1. **Seventh Generation**: Known for its plant-based formulas and commitment to sustainability.\n2. **Ecover**: Offers a range of biodegradable laundry products and focuses on sustainable packaging.\n3. **Molly’s Suds**: A non-toxic, eco-friendly laundry detergent made with simple, natural ingredients.\n4. **Dropps**: Provides laundry pods that are free from dyes and phosphates and come in compostable packaging.\n5. **Biokleen**: Focuses on natural ingredients and has formulations that are environmentally friendly.\n\nBefore selecting a brand, consider your specific laundry needs, such as scent preferences, allergenic reactions, or specific fabric care requirements. Reading reviews and checking the ingredient list can also help you make an informed decision.",
+  "stats": {
+    "word_count": 232,
+    "num_brands_mentioned": 3,
+    "brands_mentioned": [
+      "Dropps",
+      "Ecover",
+      "Seventh Generation"
+    ],
+    "num_features_mentioned": 3,
+    "features_mentioned": [
+      "material",
+      "rating",
+      "sustainability"
+    ]
+  }
+}

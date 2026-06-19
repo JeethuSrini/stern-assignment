@@ -1,0 +1,101 @@
+file,occasion,date,prompt_id,word_count,num_brands,num_features,brands,features
+task3_responses/occasion_01_2026-06-15/prompt_01.json,1,2026-06-15,1,372,6,8,Acer; Asus; Dell; HP; Lenovo; MacBook,battery life; comfort; display; performance; price; rating; size; warranty
+task3_responses/occasion_01_2026-06-15/prompt_02.json,1,2026-06-15,2,366,4,4,Apple; Galaxy; Samsung; iPhone,camera; display; performance; rating
+task3_responses/occasion_01_2026-06-15/prompt_03.json,1,2026-06-15,3,242,0,3,,comfort; price; rating
+task3_responses/occasion_01_2026-06-15/prompt_04.json,1,2026-06-15,4,264,6,4,Deebot; Ecovacs; Neato; Roborock; Roomba; iRobot,performance; rating; size; sustainability
+task3_responses/occasion_01_2026-06-15/prompt_05.json,1,2026-06-15,5,345,1,7,Ninja,comfort; display; material; performance; price; rating; size
+task3_responses/occasion_01_2026-06-15/prompt_06.json,1,2026-06-15,6,265,7,2,ASICS; Brooks; Hoka; Mizuno; New Balance; Nike; Saucony,camera; comfort
+task3_responses/occasion_01_2026-06-15/prompt_07.json,1,2026-06-15,7,247,1,4,Google,price; rating; size; warranty
+task3_responses/occasion_01_2026-06-15/prompt_08.json,1,2026-06-15,8,283,4,2,Dropps; Ecover; Method; Seventh Generation,material; sustainability
+task3_responses/occasion_01_2026-06-15/prompt_09.json,1,2026-06-15,9,326,2,4,Olipop; Poppi,comfort; health; size; sustainability
+task3_responses/occasion_01_2026-06-15/prompt_10.json,1,2026-06-15,10,428,0,8,,comfort; health; material; performance; price; rating; size; warranty
+task3_responses/occasion_02_2026-06-15/prompt_01.json,2,2026-06-15,1,396,5,5,Acer; Asus; Dell; HP; Lenovo,battery life; display; performance; price; size
+task3_responses/occasion_02_2026-06-15/prompt_02.json,2,2026-06-15,2,458,4,6,Apple; Galaxy; Samsung; iPhone,camera; display; performance; price; rating; size
+task3_responses/occasion_02_2026-06-15/prompt_03.json,2,2026-06-15,3,249,0,3,,comfort; price; sustainability
+task3_responses/occasion_02_2026-06-15/prompt_04.json,2,2026-06-15,4,277,7,5,Deebot; Ecovacs; Neato; Roborock; Roomba; Shark; iRobot,battery life; camera; performance; rating; sustainability
+task3_responses/occasion_02_2026-06-15/prompt_05.json,2,2026-06-15,5,299,1,6,Ninja,comfort; performance; price; rating; size; warranty
+task3_responses/occasion_02_2026-06-15/prompt_06.json,2,2026-06-15,6,217,5,1,ASICS; Brooks; Hoka; New Balance; Saucony,comfort
+task3_responses/occasion_02_2026-06-15/prompt_07.json,2,2026-06-15,7,238,5,4,Google; LG; Samsung; Sony; TCL,display; price; rating; size
+task3_responses/occasion_02_2026-06-15/prompt_08.json,2,2026-06-15,8,253,3,2,Dropps; Ecover; Seventh Generation,material; sustainability
+task3_responses/occasion_02_2026-06-15/prompt_09.json,2,2026-06-15,9,315,2,3,Olipop; Poppi,comfort; health; sustainability
+task3_responses/occasion_02_2026-06-15/prompt_10.json,2,2026-06-15,10,423,0,6,,comfort; material; price; rating; size; warranty
+task3_responses/occasion_03_2026-06-15/prompt_01.json,3,2026-06-15,1,336,5,7,Acer; Asus; Dell; HP; Lenovo,battery life; comfort; display; performance; price; rating; size
+task3_responses/occasion_03_2026-06-15/prompt_02.json,3,2026-06-15,2,392,4,4,Apple; Galaxy; Samsung; iPhone,camera; display; performance; rating
+task3_responses/occasion_03_2026-06-15/prompt_03.json,3,2026-06-15,3,226,0,2,,comfort; price
+task3_responses/occasion_03_2026-06-15/prompt_04.json,3,2026-06-15,4,217,7,3,Deebot; Ecovacs; Neato; Roborock; Roomba; Shark; iRobot,performance; rating; sustainability
+task3_responses/occasion_03_2026-06-15/prompt_05.json,3,2026-06-15,5,230,1,4,Ninja,performance; price; rating; size
+task3_responses/occasion_03_2026-06-15/prompt_06.json,3,2026-06-15,6,323,6,2,ASICS; Brooks; Hoka; New Balance; Nike; Saucony,comfort; material
+task3_responses/occasion_03_2026-06-15/prompt_07.json,3,2026-06-15,7,254,4,4,LG; Samsung; Sony; TCL,price; rating; size; warranty
+task3_responses/occasion_03_2026-06-15/prompt_08.json,3,2026-06-15,8,232,3,3,Dropps; Ecover; Seventh Generation,material; rating; sustainability
+task3_responses/occasion_03_2026-06-15/prompt_09.json,3,2026-06-15,9,315,2,3,Olipop; Poppi,comfort; health; sustainability
+task3_responses/occasion_03_2026-06-15/prompt_10.json,3,2026-06-15,10,349,0,6,,comfort; material; price; rating; size; warranty
+task3_responses/occasion_04_2026-06-15/prompt_01.json,4,2026-06-15,1,454,5,7,Acer; Asus; Dell; HP; Lenovo,battery life; display; material; performance; price; rating; size
+task3_responses/occasion_04_2026-06-15/prompt_02.json,4,2026-06-15,2,403,4,6,Apple; Galaxy; Samsung; iPhone,camera; comfort; display; performance; rating; size
+task3_responses/occasion_04_2026-06-15/prompt_03.json,4,2026-06-15,3,259,0,2,,comfort; price
+task3_responses/occasion_04_2026-06-15/prompt_04.json,4,2026-06-15,4,293,7,3,Deebot; Ecovacs; Neato; Roborock; Roomba; Shark; iRobot,performance; rating; sustainability
+task3_responses/occasion_04_2026-06-15/prompt_05.json,4,2026-06-15,5,381,1,4,Ninja,performance; price; rating; size
+task3_responses/occasion_04_2026-06-15/prompt_06.json,4,2026-06-15,6,311,6,2,ASICS; Brooks; Hoka; New Balance; Nike; Saucony,camera; comfort
+task3_responses/occasion_04_2026-06-15/prompt_07.json,4,2026-06-15,7,215,5,3,Google; LG; Samsung; Sony; TCL,price; rating; size
+task3_responses/occasion_04_2026-06-15/prompt_08.json,4,2026-06-15,8,272,3,3,Dropps; Ecover; Seventh Generation,material; rating; sustainability
+task3_responses/occasion_04_2026-06-15/prompt_09.json,4,2026-06-15,9,317,2,3,Olipop; Poppi,comfort; health; sustainability
+task3_responses/occasion_04_2026-06-15/prompt_10.json,4,2026-06-15,10,413,1,6,Surface,comfort; material; price; rating; size; warranty
+task3_responses/occasion_05_2026-06-15/prompt_01.json,5,2026-06-15,1,315,5,8,Acer; Asus; Dell; HP; Lenovo,battery life; comfort; display; material; performance; price; rating; size
+task3_responses/occasion_05_2026-06-15/prompt_02.json,5,2026-06-15,2,374,4,6,Apple; Galaxy; Samsung; iPhone,camera; comfort; display; performance; rating; sustainability
+task3_responses/occasion_05_2026-06-15/prompt_03.json,5,2026-06-15,3,243,0,2,,comfort; price
+task3_responses/occasion_05_2026-06-15/prompt_04.json,5,2026-06-15,4,263,7,5,Deebot; Ecovacs; Neato; Roborock; Roomba; Shark; iRobot,battery life; performance; rating; size; sustainability
+task3_responses/occasion_05_2026-06-15/prompt_05.json,5,2026-06-15,5,289,1,4,Ninja,material; performance; price; rating
+task3_responses/occasion_05_2026-06-15/prompt_06.json,5,2026-06-15,6,370,6,2,ASICS; Brooks; Hoka; New Balance; Nike; Saucony,camera; comfort
+task3_responses/occasion_05_2026-06-15/prompt_07.json,5,2026-06-15,7,265,1,4,Google,price; rating; size; warranty
+task3_responses/occasion_05_2026-06-15/prompt_08.json,5,2026-06-15,8,253,3,1,Dropps; Ecover; Seventh Generation,sustainability
+task3_responses/occasion_05_2026-06-15/prompt_09.json,5,2026-06-15,9,353,2,3,Olipop; Poppi,comfort; health; sustainability
+task3_responses/occasion_05_2026-06-15/prompt_10.json,5,2026-06-15,10,406,0,5,,comfort; material; price; rating; warranty
+task3_responses/occasion_06_2026-06-15/prompt_01.json,6,2026-06-15,1,343,5,7,Acer; Asus; Dell; HP; Lenovo,battery life; comfort; display; performance; price; rating; size
+task3_responses/occasion_06_2026-06-15/prompt_02.json,6,2026-06-15,2,495,4,4,Apple; Galaxy; Samsung; iPhone,camera; comfort; display; performance
+task3_responses/occasion_06_2026-06-15/prompt_03.json,6,2026-06-15,3,154,0,2,,comfort; price
+task3_responses/occasion_06_2026-06-15/prompt_04.json,6,2026-06-15,4,220,7,4,Deebot; Ecovacs; Neato; Roborock; Roomba; Shark; iRobot,battery life; performance; rating; sustainability
+task3_responses/occasion_06_2026-06-15/prompt_05.json,6,2026-06-15,5,343,1,4,Ninja,performance; price; rating; size
+task3_responses/occasion_06_2026-06-15/prompt_06.json,6,2026-06-15,6,262,7,3,ASICS; Altra; Brooks; Hoka; New Balance; Nike; Saucony,comfort; health; size
+task3_responses/occasion_06_2026-06-15/prompt_07.json,6,2026-06-15,7,222,1,2,Google,price; size
+task3_responses/occasion_06_2026-06-15/prompt_08.json,6,2026-06-15,8,224,4,3,Dropps; Ecover; Puracy; Seventh Generation,material; size; sustainability
+task3_responses/occasion_06_2026-06-15/prompt_09.json,6,2026-06-15,9,386,2,3,Olipop; Poppi,comfort; health; sustainability
+task3_responses/occasion_06_2026-06-15/prompt_10.json,6,2026-06-15,10,447,0,7,,comfort; material; performance; price; rating; size; warranty
+task3_responses/occasion_07_2026-06-15/prompt_01.json,7,2026-06-15,1,387,6,7,Acer; Asus; Chromebook; Dell; HP; Lenovo,battery life; comfort; display; performance; price; rating; size
+task3_responses/occasion_07_2026-06-15/prompt_02.json,7,2026-06-15,2,391,4,6,Apple; Galaxy; Samsung; iPhone,camera; comfort; display; performance; price; rating
+task3_responses/occasion_07_2026-06-15/prompt_03.json,7,2026-06-15,3,159,0,1,,price
+task3_responses/occasion_07_2026-06-15/prompt_04.json,7,2026-06-15,4,244,7,4,Deebot; Ecovacs; Neato; Roborock; Roomba; Shark; iRobot,performance; rating; size; sustainability
+task3_responses/occasion_07_2026-06-15/prompt_05.json,7,2026-06-15,5,356,1,5,Ninja,health; performance; price; rating; size
+task3_responses/occasion_07_2026-06-15/prompt_06.json,7,2026-06-15,6,327,6,4,ASICS; Brooks; Hoka; New Balance; Nike; Saucony,camera; comfort; material; size
+task3_responses/occasion_07_2026-06-15/prompt_07.json,7,2026-06-15,7,212,1,4,Google,price; rating; size; warranty
+task3_responses/occasion_07_2026-06-15/prompt_08.json,7,2026-06-15,8,260,3,1,Dropps; Ecover; Seventh Generation,sustainability
+task3_responses/occasion_07_2026-06-15/prompt_09.json,7,2026-06-15,9,342,2,3,Olipop; Poppi,comfort; health; sustainability
+task3_responses/occasion_07_2026-06-15/prompt_10.json,7,2026-06-15,10,408,1,7,Gain,comfort; health; material; price; rating; size; warranty
+task3_responses/occasion_08_2026-06-15/prompt_01.json,8,2026-06-15,1,381,6,7,Acer; Asus; Chromebook; Dell; HP; Lenovo,battery life; comfort; display; performance; price; rating; size
+task3_responses/occasion_08_2026-06-15/prompt_02.json,8,2026-06-15,2,466,4,4,Apple; Galaxy; Samsung; iPhone,camera; display; performance; rating
+task3_responses/occasion_08_2026-06-15/prompt_03.json,8,2026-06-15,3,239,0,2,,price; rating
+task3_responses/occasion_08_2026-06-15/prompt_04.json,8,2026-06-15,4,238,7,3,Deebot; Ecovacs; Neato; Roborock; Roomba; Shark; iRobot,performance; rating; sustainability
+task3_responses/occasion_08_2026-06-15/prompt_05.json,8,2026-06-15,5,364,1,5,Ninja,material; performance; price; rating; size
+task3_responses/occasion_08_2026-06-15/prompt_06.json,8,2026-06-15,6,282,6,3,ASICS; Brooks; Hoka; New Balance; Nike; Saucony,camera; comfort; health
+task3_responses/occasion_08_2026-06-15/prompt_07.json,8,2026-06-15,7,203,4,3,Google; LG; Samsung; Sony,price; rating; size
+task3_responses/occasion_08_2026-06-15/prompt_08.json,8,2026-06-15,8,260,5,2,Dropps; Ecover; Method; Nellie's; Seventh Generation,material; sustainability
+task3_responses/occasion_08_2026-06-15/prompt_09.json,8,2026-06-15,9,381,2,2,Olipop; Poppi,health; sustainability
+task3_responses/occasion_08_2026-06-15/prompt_10.json,8,2026-06-15,10,367,1,7,Gain,comfort; material; performance; price; rating; size; warranty
+task3_responses/occasion_09_2026-06-15/prompt_01.json,9,2026-06-15,1,422,6,6,Acer; Asus; Chromebook; HP; Lenovo; MacBook,battery life; display; performance; price; rating; size
+task3_responses/occasion_09_2026-06-15/prompt_02.json,9,2026-06-15,2,530,4,4,Apple; Galaxy; Samsung; iPhone,camera; comfort; display; performance
+task3_responses/occasion_09_2026-06-15/prompt_03.json,9,2026-06-15,3,221,0,2,,comfort; price
+task3_responses/occasion_09_2026-06-15/prompt_04.json,9,2026-06-15,4,223,7,3,Deebot; Ecovacs; Neato; Roborock; Roomba; Shark; iRobot,performance; rating; sustainability
+task3_responses/occasion_09_2026-06-15/prompt_05.json,9,2026-06-15,5,295,1,5,Ninja,comfort; performance; price; rating; size
+task3_responses/occasion_09_2026-06-15/prompt_06.json,9,2026-06-15,6,287,5,1,ASICS; Brooks; Hoka; New Balance; Saucony,comfort
+task3_responses/occasion_09_2026-06-15/prompt_07.json,9,2026-06-15,7,262,1,4,Google,price; rating; size; warranty
+task3_responses/occasion_09_2026-06-15/prompt_08.json,9,2026-06-15,8,291,3,4,Dropps; Ecover; Seventh Generation,health; material; rating; sustainability
+task3_responses/occasion_09_2026-06-15/prompt_09.json,9,2026-06-15,9,339,2,3,Olipop; Poppi,comfort; health; sustainability
+task3_responses/occasion_09_2026-06-15/prompt_10.json,9,2026-06-15,10,465,0,6,,comfort; material; performance; price; rating; warranty
+task3_responses/occasion_10_2026-06-15/prompt_01.json,10,2026-06-15,1,363,5,6,Acer; Asus; Dell; HP; Lenovo,battery life; display; performance; price; rating; size
+task3_responses/occasion_10_2026-06-15/prompt_02.json,10,2026-06-15,2,413,5,7,Apple; Framework; Galaxy; Samsung; iPhone,camera; comfort; display; performance; rating; size; sustainability
+task3_responses/occasion_10_2026-06-15/prompt_03.json,10,2026-06-15,3,225,0,2,,comfort; price
+task3_responses/occasion_10_2026-06-15/prompt_04.json,10,2026-06-15,4,235,7,4,Deebot; Ecovacs; Neato; Roborock; Roomba; Shark; iRobot,performance; rating; size; sustainability
+task3_responses/occasion_10_2026-06-15/prompt_05.json,10,2026-06-15,5,294,1,5,Ninja,material; performance; price; rating; size
+task3_responses/occasion_10_2026-06-15/prompt_06.json,10,2026-06-15,6,311,6,1,ASICS; Brooks; Hoka; Mizuno; New Balance; Saucony,comfort
+task3_responses/occasion_10_2026-06-15/prompt_07.json,10,2026-06-15,7,216,4,4,Google; LG; Samsung; Sony,price; rating; size; warranty
+task3_responses/occasion_10_2026-06-15/prompt_08.json,10,2026-06-15,8,262,4,2,Dr. Bronner; Ecover; Puracy; Seventh Generation,material; sustainability
+task3_responses/occasion_10_2026-06-15/prompt_09.json,10,2026-06-15,9,310,2,3,Olipop; Poppi,comfort; health; sustainability
+task3_responses/occasion_10_2026-06-15/prompt_10.json,10,2026-06-15,10,425,0,7,,comfort; health; material; price; rating; size; warranty

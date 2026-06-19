@@ -1,0 +1,25 @@
+{
+  "occasion": 6,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:21:04",
+  "prompt_id": 8,
+  "prompt": "What's the most sustainable, eco-friendly laundry detergent?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Choosing a sustainable and eco-friendly laundry detergent involves looking for products that are biodegradable, free from harmful chemicals, and have minimal environmental impact. Here are a few brands that are often recognized for their eco-friendly practices:\n\n1. **Seventh Generation**: They offer plant-based detergents that are free from dyes, synthetic fragrances, and phosphates. Their packaging is also made from recycled materials.\n\n2. **Ecover**: This brand focuses on using plant and mineral-based ingredients. Their detergents are biodegradable and packaged in eco-friendly materials.\n\n3. **Mrs. Meyer's Clean Day**: Known for their naturally derived ingredients, Mrs. Meyer's offers laundry products that are free from harsh chemicals and come in recyclable packaging.\n\n4. **Biokleen**: Their formulas are plant-based, concentrated, and free from synthetic fragrances, dyes, and preservatives. They also focus on eco-friendly packaging.\n\n5. **Dropps**: This brand offers laundry pods that are made with plant-based ingredients and come in compostable packaging. They avoid harmful chemicals and use minimal packaging materials.\n\n6. **Puracy**: Known for their natural and plant-based cleaning products, Puracy's detergent is free of sulfates, phosphates, and harsh chemicals.\n\nWhen selecting a detergent, look for certifications such as USDA Organic, EcoLogo, or Green Seal, which can indicate a product's adherence to sustainable practices. Additionally, consider buying in bulk or larger sizes to reduce packaging waste, and always check ingredient lists to ensure they align with your eco-friendly values.",
+  "stats": {
+    "word_count": 224,
+    "num_brands_mentioned": 4,
+    "brands_mentioned": [
+      "Dropps",
+      "Ecover",
+      "Puracy",
+      "Seventh Generation"
+    ],
+    "num_features_mentioned": 3,
+    "features_mentioned": [
+      "material",
+      "size",
+      "sustainability"
+    ]
+  }
+}

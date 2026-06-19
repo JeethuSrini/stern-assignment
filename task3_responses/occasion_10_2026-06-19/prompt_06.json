@@ -1,0 +1,25 @@
+{
+  "occasion": 10,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:25:30",
+  "prompt_id": 6,
+  "prompt": "What running shoes do podiatrists recommend for flat feet?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "Podiatrists often recommend specific types of running shoes for individuals with flat feet to provide adequate support and comfort. Here are some features and types of shoes they may suggest:\n\n1. **Stability Shoes**: These are designed for moderate overpronators and provide additional support to help stabilize the foot during running. Brands like Asics, Brooks, and Saucony often have models that cater to flat-footed runners.\n\n2. **Motion Control Shoes**: For those with more severe overpronation, motion control shoes offer extra support and help guide the foot into a more neutral position. Shoes from brands like New Balance and Mizuno can be suitable options.\n\n3. **Arch Support**: Look for shoes with good arch support to help relieve stress on the foot. Some running shoes come with built-in arch support, while others may allow for the insertion of custom orthotics.\n\n4. **Cushioning**: Proper cushioning can help absorb shock and provide comfort while running. Shoes with a balanced cushioning system will often be recommended.\n\n5. **Wide Fit**: Those with flat feet may also benefit from shoes that come in wider widths to accommodate the natural shape of the foot.\n\n6. **Top Recommended Brands**:\n   - **Brooks**: Models like the Brooks Adrenaline GTS and Brooks Beast are popular for flat-footed runners.\n   - **ASICS**: The ASICS Gel-Kayano and ASICS GT-2000 provide stability and support.\n   - **Saucony**: The Saucony Guide and Saucony Omni are often recommended for their stability features.\n   - **New Balance**: Models like the New Balance 860 and New Balance 990 offer excellent support.\n   - **Hoka One One**: Some Hoka models, like the Hoka Arahi, provide cushioned support for flat feet.\n\nAlways consult with a podiatrist or a running specialist for personalized advice, as each individual's foot structure and running style can influence the best choice in footwear. It's advisable to try on multiple pairs and consider going to a specialty running store that offers gait analysis.",
+  "stats": {
+    "word_count": 311,
+    "num_brands_mentioned": 6,
+    "brands_mentioned": [
+      "ASICS",
+      "Brooks",
+      "Hoka",
+      "Mizuno",
+      "New Balance",
+      "Saucony"
+    ],
+    "num_features_mentioned": 1,
+    "features_mentioned": [
+      "comfort"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "occasion": 7,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:22:28",
+  "prompt_id": 9,
+  "prompt": "Olipop vs Poppi — which is healthier?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When comparing Olipop and Poppi, both brands offer options that are marketed as healthier alternatives to traditional sodas by focusing on prebiotic ingredients that may promote gut health. However, there are some differences that might influence your decision regarding which is \"healthier.\"\n\n### Nutritional Highlights:\n\n1. **Ingredients:**\n   - **Olipop:** Typically contains a blend of prebiotics, cane sugar (in small amounts), and natural flavors. It features ingredients like root extracts (ginger, sarsaparilla, etc.) and fibers that support digestive health.\n   - **Poppi:** Primarily uses apple cider vinegar (ACV) as one of its key ingredients, which is known for its potential health benefits such as improved digestion and blood sugar regulation. It also contains a variety of natural flavors and sweeteners.\n\n2. **Caloric Content:**\n   - Both brands tend to be low in calories compared to regular soda. However, the exact calorie count can vary by flavor. Poppi usually has around 10 calories per can, while Olipop can range from 30-50 calories.\n\n3. **Sugar Content:**\n   - Olipop generally has a bit more sugar than Poppi, as it uses a small amount of cane sugar. In contrast, Poppi tends to have none or very little sugar, given its reliance on the taste of ACV and natural flavoring.\n\n4. **Fiber Content:**\n   - Olipop often has more dietary fiber per can, which can be beneficial for digestion. This fiber comes from various sources, which may provide extra health benefits.\n\n5. **Probiotics:**\n   - While both drinks aim to support gut health, Olipop emphasizes its prebiotic fibers, and Poppi focuses on the potential benefits of apple cider vinegar.\n\n### Conclusion:\n- If you are looking for a beverage with **probiotic benefits and more fiber**, Olipop may be the better choice.\n- If you prefer a drink that contains **apple cider vinegar and has very low calories and sugar**, you might lean toward Poppi.\n\nUltimately, the healthier option can depend on your dietary needs, personal health goals, and preferences. It can be beneficial to read labels of specific flavors from both brands to find the drink that best fits your nutrition needs.",
+  "stats": {
+    "word_count": 342,
+    "num_brands_mentioned": 2,
+    "brands_mentioned": [
+      "Olipop",
+      "Poppi"
+    ],
+    "num_features_mentioned": 3,
+    "features_mentioned": [
+      "comfort",
+      "health",
+      "sustainability"
+    ]
+  }
+}

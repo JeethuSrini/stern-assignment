@@ -1,0 +1,24 @@
+{
+  "occasion": 10,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:25:52",
+  "prompt_id": 10,
+  "prompt": "What should I look for when buying a mattress online?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When buying a mattress online, it's important to consider several factors to ensure you make an informed decision. Here’s a checklist of things to look for:\n\n1. **Type of Mattress**:\n   - **Innerspring**: Good for support and bounce.\n   - **Memory Foam**: Provides good contouring and pressure relief.\n   - **Latex**: Durable and offers a good balance of support and bounce.\n   - **Hybrid**: Combines innerspring coils with foam or latex layers for support and comfort.\n\n2. **Firmness Level**:\n   - Mattresses typically range from soft to firm. Consider your sleeping position (side, back, stomach) and personal preference for firmness.\n\n3. **Material Quality**:\n   - Check for high-quality materials that offer durability (e.g., high-density foam, natural latex).\n\n4. **Sleeping Position**:\n   - Choose a mattress that supports your preferred sleeping position. Side sleepers often benefit from softer mattresses, while back and stomach sleepers may prefer firmer options.\n\n5. **Body Weight**:\n   - Your weight can affect how a mattress feels. Heavier individuals may require firmer support, while lighter individuals might prefer softer options.\n\n6. **Motion Isolation**:\n   - If you sleep with a partner, look for a mattress with good motion isolation to minimize disturbances when one person moves.\n\n7. **Temperature Regulation**:\n   - Look for materials that promote airflow and cooling features if you tend to sleep hot (e.g., gel-infused foam, breathable fabrics).\n\n8. **Trial Period**:\n   - Many online retailers offer a trial period during which you can test the mattress. Look for a generous trial period (at least 30 nights) that allows returns.\n\n9. **Warranty**:\n   - Check the warranty details for coverage on defects and expected lifespan. A good warranty typically lasts 10 years or more.\n\n10. **Return Policy**:\n    - Understand the return or exchange policy in case the mattress does not meet your expectations.\n\n11. **Customer Reviews**:\n    - Read reviews and ratings from other customers to gauge satisfaction levels and common issues experienced by others.\n\n12. **Size and Dimensions**:\n    - Ensure you choose the right size for your bed frame and space (e.g., twin, full, queen, king).\n\n13. **Price**:\n    - Set a budget but remember that investing in a quality mattress can be beneficial for your health and comfort. Look for seasonal sales or discounts.\n\n14. **Certifications**:\n    - Certifications like CertiPUR-US (for foam) or OEKO-TEX indicate that materials meet certain safety and environmental standards.\n\n15. **Shipping and Delivery**:\n    - Look into shipping costs, delivery times, and whether the mattress comes rolled or requires setup.\n\nBy considering these factors, you can make a more informed decision when purchasing a mattress online, ensuring you find one that meets your comfort needs and sleeping preferences.",
+  "stats": {
+    "word_count": 425,
+    "num_brands_mentioned": 0,
+    "brands_mentioned": [],
+    "num_features_mentioned": 7,
+    "features_mentioned": [
+      "comfort",
+      "health",
+      "material",
+      "price",
+      "rating",
+      "size",
+      "warranty"
+    ]
+  }
+}

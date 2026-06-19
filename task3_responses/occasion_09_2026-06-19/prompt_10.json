@@ -1,0 +1,23 @@
+{
+  "occasion": 9,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:24:52",
+  "prompt_id": 10,
+  "prompt": "What should I look for when buying a mattress online?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When buying a mattress online, there are several important factors to consider to ensure you choose the right one for your needs. Here’s a list of key aspects to look at:\n\n1. **Type of Mattress**:\n   - Understand the different types of mattresses (memory foam, innerspring, latex, hybrid, etc.) and determine which type might be best for your sleeping style and comfort preferences.\n\n2. **Firmness Level**:\n   - Mattresses come in various firmness levels (soft, medium, firm). Consider your sleeping position (side, back, stomach) and personal preference to choose the right firmness.\n\n3. **Sleep Position**:\n   - Your preferred sleep position can dictate the type of support you need. For example, side sleepers often prefer softer mattresses that cushion the shoulders and hips, while back and stomach sleepers may benefit from firmer support.\n\n4. **Material Quality**:\n   - Look for high-quality materials that offer durability and support. This can affect the mattress's longevity and comfort.\n\n5. **Trial Period and Return Policy**:\n   - Many online mattress retailers offer a trial period (often 100 nights or more) that allows you to test the mattress and return it if it doesn’t meet your expectations. Check the return policy and any associated costs.\n\n6. **Warranty**:\n   - A good warranty can protect your investment. Look for a warranty that covers defects in materials and workmanship, typically lasting between 10 to 20 years.\n\n7. **Reviews and Ratings**:\n   - Read customer reviews and ratings to get insight into the mattress's performance, durability, and comfort. Look for reviews that describe long-term satisfaction as well as immediate comfort.\n\n8. **Shipping and Delivery**:\n   - Consider the shipping options, costs, and delivery timeline. Many companies offer free shipping, while others might charge for certain regions or expedited options.\n\n9. **Motion Isolation**:\n   - If you sleep with a partner, look for a mattress that minimizes motion transfer. This is particularly important for those who are easily disturbed by movement during the night.\n\n10. **Temperature Regulation**:\n    - Some mattresses retain heat, while others are designed to keep you cool. If you tend to sleep hot, look for materials known for breathability, like latex or gel-infused foam.\n\n11. **Edge Support**:\n    - If you often sit on the edge of your mattress or sleep close to the border, consider a mattress with strong edge support to ensure stability and comfort.\n\n12. **Price and Budget**:\n    - Set a budget and compare options within that range. Online mattresses can often provide good value, but be wary of overly cheap options as they may compromise on quality.\n\n13. **Certifications**:\n    - Look for certifications such as CertiPUR-US (for foam) or OEKO-TEX, which indicate that the materials are free from harmful chemicals and meet safety standards.\n\nBy considering these factors, you can make an informed decision when buying a mattress online that better meets your personal needs and preferences.",
+  "stats": {
+    "word_count": 465,
+    "num_brands_mentioned": 0,
+    "brands_mentioned": [],
+    "num_features_mentioned": 6,
+    "features_mentioned": [
+      "comfort",
+      "material",
+      "performance",
+      "price",
+      "rating",
+      "warranty"
+    ]
+  }
+}

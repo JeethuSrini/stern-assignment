@@ -1,0 +1,28 @@
+{
+  "occasion": 9,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:24:18",
+  "prompt_id": 4,
+  "prompt": "What's the best robot vacuum for pet hair?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "As of October 2023, several robot vacuums are highly rated for pet hair removal. Here are a few top contenders:\n\n1. **iRobot Roomba s9+**: This vacuum is known for its powerful suction, advanced navigation, and excellent pet hair pickup. The s9+ also features a self-emptying base, making it convenient for homeowners.\n\n2. **Roborock S7**: This model offers strong suction and a mopping function, allowing it to tackle pet hair effectively on both carpets and hard floors. It has intelligent mapping, which helps it avoid obstacles and clean efficiently.\n\n3. **Neato D8**: With its D-shape design, the Neato D8 can easily reach corners and edges. It has powerful suction and a large dustbin, making it suitable for homes with pets.\n\n4. **Ecovacs Deebot Ozmo T8 AIVI**: This vacuum has advanced obstacle recognition and is good at picking up pet hair on various surfaces. The mopping feature adds versatility.\n\n5. **Shark IQ Robot Self-Empty XL**: This vacuum offers self-emptying capabilities and is designed to handle pet hair. It has strong suction and smart navigation, making it a solid choice for pet owners.\n\nWhen choosing a robot vacuum for pet hair, consider factors such as suction power, brush design, filter system, and features like self-emptying and mopping capabilities. It's also a good idea to check recent user reviews to see how models perform in real-world scenarios.",
+  "stats": {
+    "word_count": 223,
+    "num_brands_mentioned": 7,
+    "brands_mentioned": [
+      "Deebot",
+      "Ecovacs",
+      "Neato",
+      "Roborock",
+      "Roomba",
+      "Shark",
+      "iRobot"
+    ],
+    "num_features_mentioned": 3,
+    "features_mentioned": [
+      "performance",
+      "rating",
+      "sustainability"
+    ]
+  }
+}

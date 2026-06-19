@@ -1,0 +1,22 @@
+{
+  "occasion": 5,
+  "date": "2026-06-19",
+  "timestamp": "2026-06-19T03:19:52",
+  "prompt_id": 8,
+  "prompt": "What's the most sustainable, eco-friendly laundry detergent?",
+  "ai_model": "gpt-4o-mini",
+  "response_text": "When looking for the most sustainable and eco-friendly laundry detergent, consider the following features:\n\n1. **Biodegradable Ingredients**: Opt for detergents made with plant-based, biodegradable ingredients that break down naturally after use.\n\n2. **Phosphate-Free**: Choose products that do not contain phosphates, which can lead to water pollution and negatively impact aquatic ecosystems.\n\n3. **Low Environmental Impact**: Look for detergents that have a minimal carbon footprint, often indicated by certifications from organizations like the Environmental Protection Agency (EPA) or EcoLogo.\n\n4. **Concentrated Formulas**: Concentrated detergents require less packaging and use less water in their formulation, resulting in a smaller carbon footprint.\n\n5. **Certifications**: Check for eco-labels such as USDA Organic, Green Seal, or Cradle to Cradle, which indicate a commitment to environmental sustainability.\n\n6. **Packaging**: Consider brands that use recyclable or biodegradable packaging, or offer refillable options to reduce plastic waste.\n\nSome popular eco-friendly laundry detergent brands include:\n\n- **Ecover**: Known for its plant-based ingredients and commitment to sustainability.\n- **Seventh Generation**: Focuses on plant-derived ingredients and has a strong stance on environmental responsibility.\n- **Mrs. Meyer's Clean Day**: Offers a range of biodegradable products with essential oils, often using recyclable packaging.\n- **Biokleen**: Features concentrated formulas that are free of harsh chemicals and offer effective cleaning.\n- **Dropps**: Uses biodegradable pods, which are convenient and reduce plastic use.\n\nUltimately, the best choice for you may depend on personal preferences, such as scent and formulation, along with your values regarding sustainability. Always read labels and research brands to ensure they align with your eco-friendly goals.",
+  "stats": {
+    "word_count": 253,
+    "num_brands_mentioned": 3,
+    "brands_mentioned": [
+      "Dropps",
+      "Ecover",
+      "Seventh Generation"
+    ],
+    "num_features_mentioned": 1,
+    "features_mentioned": [
+      "sustainability"
+    ]
+  }
+}
